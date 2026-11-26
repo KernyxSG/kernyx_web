@@ -132,45 +132,9 @@ code {
   margin: 2px 0 16px;
 }
 
-.features {
-  margin: 8px 0 16px;
-  padding-left: 20px;
-}
 
-.facts {
-  display: grid;
-  grid-template-columns: 9rem 1fr;
-  gap: 8px 16px;
-  margin: 16px 0 0;
-  font-size: 0.95rem;
-}
 
-.facts dt {
-  color: var(--muted);
-}
 
-.facts dd {
-  margin: 0;
-}
 
-.facts ul {
-  margin: 0;
-  padding-left: 18px;
-}
 
-@media (max-width: 520px) {
-  .facts {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-  .facts dd {
-    margin-bottom: 10px;
-  }
-}
 
-.promise {
-  margin-top: 48px;
-  padding: 16px 20px;
-  background: #f5f7fa;
-  border-radius: 8px;
-}
