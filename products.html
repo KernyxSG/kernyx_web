@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products — Kernyx</title>
+  <meta name="description" content="We build real device software that solve real-world problems." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/logo.png" sizes="48x48">
+</head>
+<body>
+  <main class="container">
+    <p><a href="index.html">← Kernyx</a></p>
+    <h1>Products</h1>
+
+    <section>
+      <h3>Kernyx — solar lighting app</h3>
+      <p>
+        Operators use it to look after solar-powered lamps and energy meters at
+        golf courses, resorts and towns. It runs at
+        <a href="https://app.kernyx.com">app.kernyx.com</a> and on Android.
+      </p>
+      <img class="shot" src="assets/product-lighting.png" width="1280" height="800" loading="lazy"
+           alt="The lighting app's map of a park, with lamps shown along the paths" />
+      <p class="mailnote">
+        Emails it sends: a sign-in link when an administrator adds you, and
+        alerts about your own sites (for example a lamp that stopped reporting).
+        Each person chooses which alerts they get in <em>Settings → Alerts</em>.
+        Sent from <code>noreply@kernyx.com</code> and <code>alerts@kernyx.com</code>.
+      </p>
+
+      <h3>Kernyx Projects — project tool for our team and clients</h3>
+      <p>
+        Boards, tasks, files and conversations for our engineering projects.
+        It runs at <a href="https://projects.kernyx.com">projects.kernyx.com</a>.
+        Accounts are by invitation only.
+      </p>
+      <img class="shot" src="assets/product-projects.png" width="1280" height="800" loading="lazy"
+           alt="A Kernyx Projects board with tasks in Not started, In progress, In review and Done" />
+      <p class="mailnote">
+        Emails it sends: your invitation, password resets you ask for, and
+        notices about tasks you are part of. Sent from
+        <code>projects@kernyx.com</code>.
+      </p>
+
+      <p>
+        We never send newsletters or marketing, and we never email people who
+        do not have an account. See our <a href="privacy.html">privacy policy</a>.
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        Contact:
+        <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a> ·
+        <a href="privacy.html">Privacy</a>
+      </p>
+      <p class="meta">© <span id="year"></span> Kernyx PTE. LTD. · Singapore</p>
+    </footer>
+  </main>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
