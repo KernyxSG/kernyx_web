@@ -4,40 +4,68 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Products — Kernyx</title>
-  <meta name="description" content="We build real device software that solve real-world problems." />
+  <meta name="description" content="Kernyx makes connected lights and the software that runs them." />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" href="assets/logo.png" sizes="48x48">
 </head>
-<body>
-  <main class="container">
-    <p><a href="index.html">← Kernyx</a></p>
-    <h1>Products</h1>
+<body class="landing">
+  <header class="topbar">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="" /> Kernyx</a>
+    <nav>
+      <a href="#lighting">Lighting</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <article class="product">
-      <h2 class="product-name">Kernyx</h2>
-      <p class="product-tagline">Our connected lights, run from one app.</p>
-      <img class="shot" src="assets/product-lighting.png" width="1280" height="800" loading="lazy"
-           alt="The Kernyx app's map of a park, with lights along the paths" />
-      <p><a href="https://app.kernyx.com">app.kernyx.com</a></p>
-    </article>
+  <section class="hero">
+    <h1>Connected lighting, made simple.</h1>
+    <p>
+      Kernyx makes connected lights and the software that runs them. Set them up
+      from a phone, run them from anywhere, and know when one needs a look.
+    </p>
+    <a class="button" href="#contact">Talk to us</a>
+  </section>
 
-    <article class="product">
-      <h2 class="product-name">Kernyx Projects</h2>
-      <p class="product-tagline">Where our team and clients plan and track projects together.</p>
-      <img class="shot" src="assets/product-projects.png" width="1280" height="800" loading="lazy"
-           alt="A Kernyx Projects board with tasks in Not started, In progress, In review and Done" />
-      <p><a href="https://projects.kernyx.com">projects.kernyx.com</a></p>
-    </article>
-
-    <footer>
+  <section class="feature" id="lighting">
+    <div class="feature-text">
+      <p class="eyebrow">Kernyx app</p>
+      <h2>Every light, one view.</h2>
       <p>
-        Contact:
-        <a href="mailto:contact@kernyx.com">contact@kernyx.com</a> ·
-        <a href="privacy.html">Privacy</a>
+        See every light on a map of your site, group them, set when they come on
+        and how bright, and get a heads-up when one stops reporting.
       </p>
-      <p class="meta">© <span id="year"></span> Kernyx PTE. LTD. · Singapore</p>
-    </footer>
-  </main>
+      <a class="button button-ghost" href="https://app.kernyx.com">Open the app</a>
+    </div>
+    <img class="shot" src="assets/product-lighting.png" width="1280" height="800" loading="lazy"
+         alt="The Kernyx app's map of a park, with lights along the paths" />
+  </section>
+
+  <section class="feature feature-flip" id="projects">
+    <div class="feature-text">
+      <p class="eyebrow">Kernyx Projects</p>
+      <h2>Projects your clients can follow.</h2>
+      <p>
+        Tasks, files and conversations for every installation in one place,
+        shared between our team and our clients, in English and Chinese.
+      </p>
+      <a class="button button-ghost" href="https://projects.kernyx.com">Sign in</a>
+    </div>
+    <img class="shot" src="assets/product-projects.png" width="1280" height="800" loading="lazy"
+         alt="A Kernyx Projects board with tasks in Not started, In progress, In review and Done" />
+  </section>
+
+  <section class="cta" id="contact">
+    <h2>Working on a lighting project?</h2>
+    <p>Tell us about your site and we will get back to you.</p>
+    <a class="button" href="mailto:contact@kernyx.com">contact@kernyx.com</a>
+  </section>
+
+  <footer class="landing-footer">
+    <span>© <span id="year"></span> Kernyx PTE. LTD. · Singapore</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="https://www.linkedin.com/company/kernyx/">LinkedIn</a></span>
+  </footer>
+
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
