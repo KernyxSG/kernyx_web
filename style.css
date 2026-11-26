@@ -300,3 +300,71 @@ code {
     margin: 32px 16px 0;
   }
 }
+
+.hero-logo {
+  height: 96px;
+  width: auto;
+  margin: 0 auto 24px;
+  display: block;
+}
+
+.band {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.cards-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: box-shadow 0.15s;
+}
+
+a.card:hover {
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  display: block;
+}
+
+.card h3 {
+  margin: 14px 0 4px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card-plain h3 {
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  .cards,
+  .cards-3 {
+    grid-template-columns: 1fr;
+  }
+}
