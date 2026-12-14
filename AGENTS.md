@@ -36,7 +36,7 @@ These apply to all work in this repo.
 ### Verification and tests
 - Verify every step before the next: run the test, call the function, check the output.
 - A bug fix comes with an automated test for the broken case, in the same commit. Only if a test can't be written (live hardware, missing external service) add a `TOTEST.md` entry saying why.
-- A red test is yours to fix, even if you didn't cause it. "Pre-existing" or "unrelated" is never a reason to leave it. If truly out of scope, say so plainly — "an open failure I am choosing to leave", with the reason and what it would take — file it in the TODO with the evidence, and ask.
+- A red test is yours to fix, even if you didn't cause it. "Pre-existing" or "unrelated" is never a reason to leave it. If truly out of scope, say so plainly — "an open failure I am choosing to leave", with the reason and what it would take — file it in the TODO with the evidence, and ask. A failure that predates you is the start of the investigation: find out what it stopped checking.
 - Never delete or weaken a test to make it pass. If the test is provably wrong, fix its aim, not its tolerance, and say so in the commit.
 - Skips are failures.
 - Before calling work done, the project's full test command passes — not a hand-picked subset. A red suite with no useful output may be a missing tool: check it exists on the suite's own PATH (including nvm/venv bins) before believing the failure.
