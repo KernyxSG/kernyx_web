@@ -61,7 +61,7 @@ These apply to all work in this repo.
 ### Git
 - Never drop, delete or discard stashes, branches or any git state holding work. Merge or cherry-pick; resolve conflicts or ask.
 - Never stash, reset or checkout files while background agents are running.
-- Where to push: trivial changes straight to main after lint + the tests for touched files; non-trivial changes and features through a PR. Either way the full suite (CI) must pass before it is called done. Merging a PR is the owner's call unless the repo says otherwise. Whether to commit or push at all follows the repo's own rule.
+- Where to push: straight to main once the affected tests pass locally. A PR only when the change needs a full CI run before main (big features, wide refactors, changes whose checks can't run locally) or someone else should see it first. Either way the full suite (CI) must pass before it is called done. Merging a PR is the owner's call unless the repo says otherwise. Whether to commit or push at all follows the repo's own rule.
 - Commits: imperative mood, sentence case. Never mention AI; no Co-Authored-By lines.
 - Smallest commits that each still run. Amend small unpushed follow-ups (docs, TOTEST, comments) into their parent. Suggest squashing fix-up commits before pushing.
 - Worktrees only when isolation helps (parallel, risky, long-running, or a dirty tree).
