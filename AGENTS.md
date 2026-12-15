@@ -60,6 +60,7 @@ These apply to all work in this repo.
 
 ### Git
 - Never drop, delete or discard stashes, branches or any git state holding work. Merge or cherry-pick; resolve conflicts or ask.
+- Before deleting anything (files, folders, worktrees, data): make the safety copy, check it holds what will go (list it, compare file counts), and delete only if that check passes, chained with `&&` so a failed copy stops the delete. A file a pre-delete check left out (by name, size or pattern) is reported as unchecked, never as covered.
 - Never stash, reset or checkout files while background agents are running.
 - Where to push: straight to main once the affected tests pass locally. A PR only when the change needs a full CI run before main (big features, wide refactors, changes whose checks can't run locally) or someone else should see it first. Either way the full suite (CI) must pass before it is called done. Merging a PR is the owner's call unless the repo says otherwise. Whether to commit or push at all follows the repo's own rule.
 - Commits: imperative mood, sentence case. Never mention AI; no Co-Authored-By lines.
